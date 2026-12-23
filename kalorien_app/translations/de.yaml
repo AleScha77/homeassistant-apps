@@ -1,0 +1,22 @@
+configuration:
+  adresse:
+    name: Adresse
+    description: Der Name, unter dem Home Assistant von außen erreichbar ist, ohne https und ohne Port.
+  externer_port:
+    name: Port von außen
+    description: Muss zum veröffentlichten Port und zur Freigabe im Router passen.
+  datenbank_schluessel:
+    name: Datenbankschlüssel
+    description: Mindestens 20 Zeichen. Nach dem ersten Start nie mehr ändern und im Passwortmanager sichern, ohne ihn sind die Daten verloren.
+  einrichtungscode:
+    name: Einrichtungscode
+    description: Mindestens 20 Zeichen. Damit legt die erste Person ihr Konto an, danach ist er wirkungslos.
+  messwerte_geheimnis:
+    name: Geheimschlüssel für Messwerte
+    description: Mindestens 20 Zeichen. Damit weist sich Home Assistant beim Senden der Messwerte aus.
+  zertifikat:
+    name: Zertifikatsdatei
+  zertifikat_schluessel:
+    name: Schlüsseldatei zum Zertifikat
+network:
+  8443/tcp: Web-App per HTTPS

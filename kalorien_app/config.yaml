@@ -1,0 +1,35 @@
+name: Kalorien-App
+version: "0.1.0"
+slug: kalorien_app
+description: Kalorientagebuch für den eigenen Haushalt
+arch:
+  - amd64
+image: ghcr.io/alescha77/kalorien-app
+startup: application
+boot: auto
+init: true
+stage: experimental
+ports:
+  8443/tcp: 8443
+ports_description:
+  8443/tcp: Web-App per HTTPS
+map:
+  - type: ssl
+    read_only: true
+backup: cold
+options:
+  adresse: ""
+  externer_port: 8443
+  datenbank_schluessel: ""
+  einrichtungscode: ""
+  messwerte_geheimnis: ""
+  zertifikat: fullchain.pem
+  zertifikat_schluessel: privkey.pem
+schema:
+  adresse: str
+  externer_port: port
+  datenbank_schluessel: password
+  einrichtungscode: password
+  messwerte_geheimnis: password
+  zertifikat: str
+  zertifikat_schluessel: str
